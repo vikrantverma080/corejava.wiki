@@ -4,4 +4,4 @@ Q3) Explain OOPS concepts in detail.
 Q4) Explain how to implement Singleton design pattern?
 Q5) Is String class Mutable or Immutable? Help with an example.
 Q6) Can we overload and override constructors?
-Q7) 
+Q7) Difference between URI and URL?
